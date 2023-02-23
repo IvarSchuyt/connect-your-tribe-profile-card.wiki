@@ -11,6 +11,10 @@ Ik maakte als eerst het geraamte van de site; een grote vierkant in het midden v
 
 De muzieksuggesties waren een spontaan idee na de presentatie van Justus over shouts. Ik had eigenlijk niet verwacht dat het zou lukken, maar het op het laatste moment toegevoegd en het werkt prima.
 
+## Gegevens uit de API
+![image](https://user-images.githubusercontent.com/112855849/220888466-eebdc60f-a417-4baa-a65b-10fdd1e05ca7.png)
+
+
 # Integreren
 Ik heb de site online gezet met cyclic.sh.
 # Testen
