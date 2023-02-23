@@ -8,6 +8,9 @@ Ik begon deze taak met het lezen van de uitleg op github. Het opzetten van mijn 
 ![image](https://user-images.githubusercontent.com/112855849/220878206-1ea0bf41-09d0-49e9-aba5-30cc412ef0de.png)
 
 Ik maakte als eerst het geraamte van de site; een grote vierkant in het midden van het scherm met wat tekst erin. Toen ik dat af had begon ik de pagina een beetje te stylen, ik voegde een achtergrond met een lichte gradient toe, een netter lettertype en een border radius aan sommige elementen. Eerst had ik de ballonnetjes met muzieksuggesties een witte achtergrond gegeven, maar ik had er toch voor gekozen om ze transparant te houden. Na het kleurcontrast gecheckt te hebben bleek het prima te zijn. 
+
+De muzieksuggesties waren een spontaan idee na de presentatie van Justus over shouts. Ik had eigenlijk niet verwacht dat het zou lukken, maar het op het laatste moment toegevoegd en het werkt prima.
+
 # Integreren
 Ik heb de site online gezet met cyclic.sh.
 # Testen
