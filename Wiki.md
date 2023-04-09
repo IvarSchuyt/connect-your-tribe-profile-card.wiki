@@ -14,6 +14,28 @@ De muzieksuggesties waren een spontaan idee na de presentatie van Justus over sh
 ## Gegevens uit de API
 ![image](https://user-images.githubusercontent.com/112855849/220888466-eebdc60f-a417-4baa-a65b-10fdd1e05ca7.png)
 
+``` js
+
+app.post("/", function (request, response) {
+  console.log(request.body);
+  request.body.text = "Suggested song: " + request.body.text;
+  const headers = {
+    headers: {
+      Accept: "application/json",
+      "Content-Type": "application/json",
+    },
+    method: "POST",
+    body: JSON.stringify(request.body),
+  };
+  const url = "https://whois.fdnd.nl/api/v1/shout";
+
+  fetchJson(url, headers).then((data) => {
+    response.redirect(303, "/");
+  });
+});
+
+```
+
 
 # Integreren
 Ik heb de site online gezet met cyclic.sh.
